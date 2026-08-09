@@ -1,0 +1,1499 @@
+{
+  "model": "embeddinggemma",
+  "records": [
+    {
+      "name": "ADDUSERS",
+      "description": "Add or list users to/from a CSV file",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "ARP",
+      "description": "Address Resolution Protocol",
+      "category": "network",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "ASSOC",
+      "description": "Change file extension associations",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "ASSOCIAT",
+      "description": "One step file association",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "ATTRIB",
+      "description": "Change file attributes",
+      "category": "filesystem",
+      "risk": "medium",
+      "examples": []
+    },
+    {
+      "name": "BCDBOOT",
+      "description": "Create or repair a system partition",
+      "category": "other",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "BOOTCFG",
+      "description": "Edit Windows boot settings",
+      "category": "other",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "BROWSTAT",
+      "description": "Get domain, browser and PDC info",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CACLS",
+      "description": "Change file permissions",
+      "category": "security",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CALL",
+      "description": "Call one batch program from another",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CD",
+      "description": "Change Directory - move to a specific Folder",
+      "category": "filesystem",
+      "risk": "low",
+      "examples": [
+        "go to Downloads",
+        "change to the parent folder",
+        "take me to this directory"
+      ]
+    },
+    {
+      "name": "CHANGE",
+      "description": "Change Terminal Server Session properties",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CHKDSK",
+      "description": "Check Disk - check and repair disk problems",
+      "category": "system",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CHKNTFS",
+      "description": "Check the NTFS file system",
+      "category": "system",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CHOICE",
+      "description": "Accept keyboard input to a batch file",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CIPHER",
+      "description": "Encrypt or Decrypt files/folders",
+      "category": "security",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CLEANMGR",
+      "description": "Automated cleanup of Temp files, recycle bin",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CLEARMEM",
+      "description": "Clear memory leaks",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CLIP",
+      "description": "Copy STDIN to the Windows clipboard.",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CLS",
+      "description": "Clear the screen",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CLUSTER",
+      "description": "Windows Clustering",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CMD",
+      "description": "Start a new CMD shell",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CMDKEY",
+      "description": "Manage stored usernames/passwords",
+      "category": "security",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "COLOR",
+      "description": "Change colors of the CMD window",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "COMP",
+      "description": "Compare the contents of two files or sets of files",
+      "category": "filesystem",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "COMPACT",
+      "description": "Compress files or folders on an NTFS partition",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "COMPRESS",
+      "description": "Compress individual files on an NTFS partition",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CON2PRT",
+      "description": "Connect or disconnect a Printer",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CONVERT",
+      "description": "Convert a FAT drive to NTFS.",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "COPY",
+      "description": "Copy one or more files to another location",
+      "category": "filesystem",
+      "risk": "medium",
+      "examples": [
+        "copy this file to Documents",
+        "duplicate this file"
+      ]
+    },
+    {
+      "name": "CSCCMD",
+      "description": "Client-side caching (Offline Files)",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "CSVDE",
+      "description": "Import or Export Active Directory data",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DATE",
+      "description": "Display or set the date",
+      "category": "system",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DEFRAG",
+      "description": "Defragment hard drive",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DEL",
+      "description": "Delete one or more files",
+      "category": "filesystem",
+      "risk": "high",
+      "examples": [
+        "delete this file",
+        "remove this file permanently"
+      ]
+    },
+    {
+      "name": "DELPROF",
+      "description": "Delete NT user profiles",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DELTREE",
+      "description": "Delete a folder and all subfolders",
+      "category": "other",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "DEVCON",
+      "description": "Device Manager Command Line Utility",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DIR",
+      "description": "Display a list of files and folders",
+      "category": "filesystem",
+      "risk": "low",
+      "examples": [
+        "show files here",
+        "what is in this folder",
+        "list this directory"
+      ]
+    },
+    {
+      "name": "DIRUSE",
+      "description": "Display disk usage",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DISKCOMP",
+      "description": "Compare the contents of two floppy disks",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DISKCOPY",
+      "description": "Copy the contents of one floppy disk to another",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DISKPART",
+      "description": "Disk Administration",
+      "category": "other",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "DNSSTAT",
+      "description": "DNS Statistics",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DOSKEY",
+      "description": "Edit command line, recall commands, and create macros",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DSACLS",
+      "description": "Active Directory ACLs",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DSADD",
+      "description": "Add items to active directory (user group computer)",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DSGET",
+      "description": "View items in active directory (user group computer)",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DSQUERY",
+      "description": "Search for items in active directory (user group computer)",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DSMOD",
+      "description": "Modify items in active directory (user group computer)",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DSMOVE",
+      "description": "Move an Active directory Object",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "DSRM",
+      "description": "Remove items from Active Directory",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "ECHO",
+      "description": "Display message on screen",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "ENDLOCAL",
+      "description": "End localisation of environment changes in a batch file\u2022",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "ERASE",
+      "description": "Delete one or more files",
+      "category": "filesystem",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "EVENTCREATE",
+      "description": "Add a message to the Windows event log",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "EXIT",
+      "description": "Quit the current script/routine and set an errorlevel\u2022",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "EXPAND",
+      "description": "Uncompress files",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "EXTRACT",
+      "description": "Uncompress CAB files",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "FC",
+      "description": "Compare two files",
+      "category": "filesystem",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "FIND",
+      "description": "Search for a text string in a file",
+      "category": "filesystem",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "FINDSTR",
+      "description": "Search for strings in files",
+      "category": "filesystem",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "FOR /F",
+      "description": "Loop command: against a set of files",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "FOR",
+      "description": "Loop command: all options Files, Directory, List\u2022",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "FORFILES",
+      "description": "Batch process multiple files",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "FORMAT",
+      "description": "Format a disk",
+      "category": "other",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "FREEDISK",
+      "description": "Check free disk space (in bytes)",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "FSUTIL",
+      "description": "File and Volume utilities",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "FTP",
+      "description": "File Transfer Protocol",
+      "category": "network",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "FTYPE",
+      "description": "Display or modify file types used in file extension associations\u2022",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "GLOBAL",
+      "description": "Display membership of global groups",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "GOTO",
+      "description": "Direct a batch program to jump to a labelled line\u2022",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "GPUPDATE",
+      "description": "Update Group Policy settings",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "HELP",
+      "description": "Online Help",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "ICACLS",
+      "description": "Change file and folder permissions",
+      "category": "security",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "IF",
+      "description": "Conditionally perform a command",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "IFMEMBER",
+      "description": "Is the current user in an NT Workgroup",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "IPCONFIG",
+      "description": "Configure IP",
+      "category": "network",
+      "risk": "low",
+      "examples": [
+        "what is my IP address",
+        "show my network adapter configuration"
+      ]
+    },
+    {
+      "name": "KILL",
+      "description": "Remove a program from memory",
+      "category": "process",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "LABEL",
+      "description": "Edit a disk label",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "LOCAL",
+      "description": "Display membership of local groups",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "LOGEVENT",
+      "description": "Write text to the NT event viewer",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "LOGMAN",
+      "description": "Manage Performance Monitor",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "LOGOFF",
+      "description": "Log a user off",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "LOGTIME",
+      "description": "Log the date and time in a file",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MAPISEND",
+      "description": "Send email from the command line",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MBSACLI",
+      "description": "Baseline Security Analyzer.",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MEM",
+      "description": "Display memory usage",
+      "category": "system",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MD",
+      "description": "Create new folders",
+      "category": "filesystem",
+      "risk": "medium",
+      "examples": [
+        "create a folder called reports",
+        "make a new directory"
+      ]
+    },
+    {
+      "name": "MKLINK",
+      "description": "Create a symbolic link (linkd)",
+      "category": "filesystem",
+      "risk": "medium",
+      "examples": []
+    },
+    {
+      "name": "MODE",
+      "description": "Configure a system device",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MORE",
+      "description": "Display output, one screen at a time",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MOUNTVOL",
+      "description": "Manage a volume mount point",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MOVE",
+      "description": "Move files from one folder to another",
+      "category": "filesystem",
+      "risk": "medium",
+      "examples": [
+        "move this file to Downloads",
+        "relocate this file"
+      ]
+    },
+    {
+      "name": "MOVEUSER",
+      "description": "Move a user from one domain to another",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MSG",
+      "description": "Send a message",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MSIEXEC",
+      "description": "Microsoft Windows Installer",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MSINFO",
+      "description": "Windows NT diagnostics",
+      "category": "system",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MSTSC",
+      "description": "Terminal Server Connection (Remote Desktop Protocol)",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MUNGE",
+      "description": "Find and Replace text within file(s)",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "MV",
+      "description": "Copy in-use files",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "NET",
+      "description": "Manage network resources",
+      "category": "network",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "NETDOM",
+      "description": "Domain Manager",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "NETSH",
+      "description": "Configure Network Interfaces, Windows Firewall & Remote access",
+      "category": "network",
+      "risk": "medium",
+      "examples": []
+    },
+    {
+      "name": "NETSVC",
+      "description": "Command-line Service Controller",
+      "category": "services",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "NBTSTAT",
+      "description": "Display networking statistics (NetBIOS over TCP/IP)",
+      "category": "network",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "NETSTAT",
+      "description": "Display networking statistics (TCP/IP)",
+      "category": "network",
+      "risk": "low",
+      "examples": [
+        "show active network connections",
+        "what ports are open"
+      ]
+    },
+    {
+      "name": "NOW",
+      "description": "Display the current Date and Time",
+      "category": "system",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "NSLOOKUP",
+      "description": "Name server lookup",
+      "category": "network",
+      "risk": "low",
+      "examples": [
+        "look up the IP for this domain",
+        "query DNS"
+      ]
+    },
+    {
+      "name": "NTBACKUP",
+      "description": "Backup folders to tape",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "NTRIGHTS",
+      "description": "Edit user account rights",
+      "category": "security",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "OPENFILES",
+      "description": "Query or display open files",
+      "category": "filesystem",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PATH",
+      "description": "Display or set a search path for executable files\u2022",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PATHPING",
+      "description": "Trace route plus network latency and packet loss",
+      "category": "network",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PAUSE",
+      "description": "Suspend processing of a batch file and display a message\u2022",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PERMS",
+      "description": "Show permissions for a user",
+      "category": "security",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PERFMON",
+      "description": "Performance Monitor",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PING",
+      "description": "Test a network connection",
+      "category": "network",
+      "risk": "low",
+      "examples": [
+        "can I reach google.com",
+        "test connectivity to this server"
+      ]
+    },
+    {
+      "name": "POPD",
+      "description": "Restore the previous value of the current directory saved by PUSHD\u2022",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PORTQRY",
+      "description": "Display the status of ports and services",
+      "category": "network",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "POWERCFG",
+      "description": "Configure power settings",
+      "category": "system",
+      "risk": "medium",
+      "examples": []
+    },
+    {
+      "name": "PRINT",
+      "description": "Print a text file",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PRINTBRM",
+      "description": "Print queue Backup/Recovery",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PRNCNFG",
+      "description": "Display, configure or rename a printer",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PRNMNGR",
+      "description": "Add, delete, list printers set the default printer",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PROMPT",
+      "description": "Change the command prompt",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PSEXEC",
+      "description": "Execute process remotely",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PSFILE",
+      "description": "Show files opened remotely",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PSGETSID",
+      "description": "Display the SID of a computer or a user",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PSINFO",
+      "description": "List information about a system",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PSKILL",
+      "description": "Kill processes by name or process ID",
+      "category": "process",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "PSLIST",
+      "description": "List detailed information about processes",
+      "category": "process",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PSLOGGEDON",
+      "description": "Who's logged on (locally or via resource sharing)",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PSLOGLIST",
+      "description": "Event log records",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PSPASSWD",
+      "description": "Change account password",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PSSERVICE",
+      "description": "View and control services",
+      "category": "services",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PSSHUTDOWN",
+      "description": "Shutdown or reboot a computer",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PSSUSPEND",
+      "description": "Suspend processes",
+      "category": "process",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "PUSHD",
+      "description": "Save and then change the current directory",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "QGREP",
+      "description": "Search file(s) for lines that match a given pattern.",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "RASDIAL",
+      "description": "Manage RAS connections",
+      "category": "network",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "RASPHONE",
+      "description": "Manage RAS connections",
+      "category": "network",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "RECOVER",
+      "description": "Recover a damaged file from a defective disk.",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "REG",
+      "description": "Registry: Read, Set, Export, Delete keys and values",
+      "category": "other",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "REGEDIT",
+      "description": "Import or export registry settings",
+      "category": "other",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "REGSVR32",
+      "description": "Register or unregister a DLL",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "REGINI",
+      "description": "Change Registry Permissions",
+      "category": "other",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "REM",
+      "description": "Record comments (remarks) in a batch file",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "REN",
+      "description": "Rename a file or files",
+      "category": "filesystem",
+      "risk": "medium",
+      "examples": [
+        "rename this file",
+        "change the filename"
+      ]
+    },
+    {
+      "name": "REPLACE",
+      "description": "Replace or update one file with another",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "RD",
+      "description": "Delete folder(s)",
+      "category": "filesystem",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "RMTSHARE",
+      "description": "Share a folder or a printer",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "ROBOCOPY",
+      "description": "Robust File and Folder Copy",
+      "category": "filesystem",
+      "risk": "medium",
+      "examples": []
+    },
+    {
+      "name": "ROUTE",
+      "description": "Manipulate network routing tables",
+      "category": "network",
+      "risk": "medium",
+      "examples": []
+    },
+    {
+      "name": "RUN",
+      "description": "Start | RUN commands",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "RUNAS",
+      "description": "Execute a program under a different user account",
+      "category": "security",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "RUNDLL32",
+      "description": "Run a DLL command (add/remove print connections)",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SC",
+      "description": "Service Control",
+      "category": "services",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "SCHTASKS",
+      "description": "Schedule a command to run at a specific time",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SCLIST",
+      "description": "Display NT Services",
+      "category": "services",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SET",
+      "description": "Display, set, or remove environment variables",
+      "category": "other",
+      "risk": "medium",
+      "examples": []
+    },
+    {
+      "name": "SETLOCAL",
+      "description": "Control the visibility of environment variables\u2022",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SETX",
+      "description": "Set environment variables permanently",
+      "category": "other",
+      "risk": "medium",
+      "examples": []
+    },
+    {
+      "name": "SFC",
+      "description": "System File Checker",
+      "category": "system",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "SHARE",
+      "description": "List or edit a file share or print share",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SHIFT",
+      "description": "Shift the position of replaceable parameters in a batch file\u2022",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SHORTCUT",
+      "description": "Create a windows shortcut (.LNK file)",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SHOWGRPS",
+      "description": "List the NT Workgroups a user has joined",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SHOWMBRS",
+      "description": "List the Users who are members of a Workgroup",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SHUTDOWN",
+      "description": "Shutdown the computer",
+      "category": "system",
+      "risk": "high",
+      "examples": []
+    },
+    {
+      "name": "SLEEP",
+      "description": "Wait for x seconds",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SLMGR",
+      "description": "Software Licensing Management (Vista/2008)",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SOON",
+      "description": "Schedule a command to run in the near future",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SORT",
+      "description": "Sort input",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "START",
+      "description": "Start a program or command in a separate window\u2022",
+      "category": "process",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SU",
+      "description": "Switch User",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SUBINACL",
+      "description": "Edit file and folder Permissions, Ownership and Domain",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SUBST",
+      "description": "Associate a path with a drive letter",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "SYSTEMINFO",
+      "description": "List system configuration",
+      "category": "system",
+      "risk": "low",
+      "examples": [
+        "tell me about this computer",
+        "show system information"
+      ]
+    },
+    {
+      "name": "TASKLIST",
+      "description": "List running applications and services",
+      "category": "process",
+      "risk": "low",
+      "examples": [
+        "show running programs",
+        "list processes"
+      ]
+    },
+    {
+      "name": "TASKKILL",
+      "description": "Remove a running process from memory",
+      "category": "process",
+      "risk": "high",
+      "examples": [
+        "stop process 1234",
+        "kill this process"
+      ]
+    },
+    {
+      "name": "TIME",
+      "description": "Display or set the system time",
+      "category": "system",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "TIMEOUT",
+      "description": "Delay processing of a batch file",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "TITLE",
+      "description": "Set the window title for a CMD.EXE session",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "TLIST",
+      "description": "Task list with full path",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "TOUCH",
+      "description": "Change file timestamps",
+      "category": "filesystem",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "TRACERT",
+      "description": "Trace route to a remote host",
+      "category": "network",
+      "risk": "low",
+      "examples": [
+        "trace the route to a host",
+        "how does traffic reach this server"
+      ]
+    },
+    {
+      "name": "TREE",
+      "description": "Graphical display of folder structure",
+      "category": "filesystem",
+      "risk": "low",
+      "examples": [
+        "show the folder tree",
+        "display directory structure"
+      ]
+    },
+    {
+      "name": "TYPE",
+      "description": "Display the contents of a text file",
+      "category": "filesystem",
+      "risk": "low",
+      "examples": [
+        "show this text file",
+        "read this file in the terminal"
+      ]
+    },
+    {
+      "name": "TYPEPERF",
+      "description": "Write performance data to a log file",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "USRSTAT",
+      "description": "List domain usernames and last login",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "VER",
+      "description": "Display version information",
+      "category": "system",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "VERIFY",
+      "description": "Verify that files have been saved",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "VOL",
+      "description": "Display a disk label",
+      "category": "system",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "WHERE",
+      "description": "Locate and display files in a directory tree",
+      "category": "filesystem",
+      "risk": "low",
+      "examples": [
+        "find this executable",
+        "locate this file in the path"
+      ]
+    },
+    {
+      "name": "WHOAMI",
+      "description": "Output the current UserName and domain",
+      "category": "system",
+      "risk": "low",
+      "examples": [
+        "who am I",
+        "what user am I logged in as"
+      ]
+    },
+    {
+      "name": "WINDIFF",
+      "description": "Compare the contents of two files or sets of files",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "WINMSD",
+      "description": "Windows system diagnostics",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "WINMSDP",
+      "description": "Windows system diagnostics II",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "WINRM",
+      "description": "Windows Remote Management",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "WINRS",
+      "description": "Windows Remote Shell",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "WMIC",
+      "description": "WMI Commands",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "XCACLS",
+      "description": "Change file and folder permissions",
+      "category": "security",
+      "risk": "low",
+      "examples": []
+    },
+    {
+      "name": "XCOPY",
+      "description": "Copy files and folders",
+      "category": "filesystem",
+      "risk": "medium",
+      "examples": []
+    },
+    {
+      "name": "::",
+      "description": "Comment / Remark",
+      "category": "other",
+      "risk": "low",
+      "examples": []
+    }
+  ]
+}
